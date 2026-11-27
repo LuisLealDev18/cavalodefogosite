@@ -212,3 +212,9 @@ footer .logo img{height:64px}
   .hero .row .btn:first-child{grid-column:1/-1}
   .hero .row .btn{width:auto;justify-content:center;padding:0 12px}
 }
+/* correção: fotos da seção "A casa" no celular */
+html,body{max-width:100%;overflow-x:hidden}
+@media(max-width:800px){
+  .stack-img{position:static;aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;margin-top:16px}
+  .stack-img img,.stack-img img:first-child,.stack-img img:last-child{position:static;inset:auto;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:0;border-radius:16px}
+}
